@@ -1,4 +1,4 @@
-# DOMS ~Dojo Management System~
+# DOMS ～Dojo Management System～
 本当はCoderDojoMangementSystemだが、語呂合わせで「DojoMangementSystem」とする。
 
 略称として「DOMS(ドムス)」とする。(ちょっとガンダムに出てきそうだが。。。)
